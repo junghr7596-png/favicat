@@ -1,0 +1,1749 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>당신의 일상에 작은 행복을, 파비캣 ♡</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="https://hangeul.pstatic.net/hangeul_static/css/maru-buri.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Forum&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --i1: url(/image/pouch_red.jpg);
+      --i2: url(/image/pouch_blue.jpg);
+      --i3: url(/image/pouch_yellow.jpg);
+      --i4: url(/image/pouch_strawberry.jpg);
+      --i5: url(/image/pouch_pinkflower.jpg);
+      --i6: url(/image/pouch_bigflower_red.jpg);
+      --i7: url(/image/rippouch.jpg);
+      --i8: url(/image/pouch_teddybear.jpg);
+      --i9: url(/image/pouch_earphone.jpg);
+      --i10: url(/image/packpouch_black.jpg);
+      --i11: url(/image/packpouch_red.jpg);
+      --i12: url(/image/packpouch_pink.jpg);
+      --i13: url(/image/packpouch_strawberry4.jpg);
+      --i14: url(/image/packpouch_yellowflower.jpg);
+      --i15: url(/image/packpouch_green.jpg);
+      --bg: #f8f4ef;
+      --sand: #ede3d8;
+      --latte: #d8c5b4;
+      --mocha: #8a6a57;
+      --deep: #5b4033;
+      --ink: #2f241f;
+      --mute: #85736a;
+      --line: #e3d6ca;
+      --card: #fffdfa;
+      --s1: #ede3d8;
+      --s2: #e4d3c3;
+      --s3: #d9c3b0;
+      --pf: 'Forum', 'Noto Serif KR', 'Times New Roman', serif;
+      --mj: 'Noto Serif KR', 'Nanum Myeongjo', 'Batang', serif;
+      --sans: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+      box-sizing: border-box;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    @media (prefers-color-scheme:dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #1e1815;
+        --sand: #2a221e;
+        --latte: #4a3a31;
+        --mocha: #c9a58f;
+        --deep: #e8d3c4;
+        --ink: #f4ebe4;
+        --mute: #b8a89d;
+        --line: #3a2f29;
+        --card: #262019;
+        --s1: #2a221e;
+        --s2: #31271f;
+        --s3: #3a2d24
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #1e1815;
+      --sand: #2a221e;
+      --latte: #4a3a31;
+      --mocha: #c9a58f;
+      --deep: #e8d3c4;
+      --ink: #f4ebe4;
+      --mute: #b8a89d;
+      --line: #3a2f29;
+      --card: #262019;
+      --s1: #2a221e;
+      --s2: #31271f;
+      --s3: #3a2d24
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 56px)
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      background-color: #fff;
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.7
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0 0 auto;
+      height: env(safe-area-inset-top, 0px);
+      background: var(--bg);
+      z-index: 60
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      font-weight: 400
+    }
+
+    p {
+      margin: 0
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    button {
+      font: inherit;
+      color: inherit
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--mocha);
+      outline-offset: 3px
+    }
+
+    .wrap {
+      width: min(1120px, 100% - 40px);
+      margin-inline: auto
+    }
+
+    .im,
+    .hp,
+    .band,
+    .side,
+    .ft {
+      background-color: var(--latte);
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center
+    }
+
+    .ft-txt {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .i1 {
+      background-image: var(--i1)
+    }
+
+    .i2 {
+      background-image: var(--i2)
+    }
+
+    .i3 {
+      background-image: var(--i3)
+    }
+
+    .i4 {
+      background-image: var(--i4)
+    }
+
+    .i5 {
+      background-image: var(--i5)
+    }
+
+    .i6 {
+      background-image: var(--i6)
+    }
+
+    .i7 {
+      background-image: var(--i7)
+    }
+
+    .i8 {
+      background-image: var(--i8)
+    }
+
+    .i9 {
+      background-image: var(--i9)
+    }
+
+    .i10 {
+      background-image: var(--i10)
+    }
+
+    .i11 {
+      background-image: var(--i11)
+    }
+
+    .i12 {
+      background-image: var(--i12)
+    }
+
+    .i13 {
+      background-image: var(--i13)
+    }
+
+    .i14 {
+      background-image: var(--i14)
+    }
+
+    .i15 {
+      background-image: var(--i15)
+    }
+
+    /* header */
+    .bar {
+      background: var(--deep);
+      color: var(--bg);
+      text-align: center;
+      font-size: 13px;
+      padding: 7px 12px;
+      letter-spacing: .02em
+    }
+
+    .head {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      height: 84px;
+      gap: 12px
+    }
+
+    .search {
+      display: flex;
+      max-width: 220px;
+      border-bottom: 1.5px solid var(--deep)
+    }
+
+    .search input {
+      border: 0;
+      background: transparent;
+      padding: 6px 2px;
+      width: 100%;
+      font: inherit;
+      font-size: 14px;
+      color: var(--ink)
+    }
+
+    .search input:focus {
+      outline: none
+    }
+
+    .search span {
+      color: var(--deep);
+      padding: 4px
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      line-height: 1;
+    }
+
+    .logo em {
+      font-family: var(--pf);
+      font-weight: 400;
+      font-size: 36px;
+      color: var(--deep)
+    }
+
+    .logo span {
+      font-family: var(--mj);
+      font-size: 12px;
+      letter-spacing: .5em;
+      color: var(--mocha);
+    }
+
+    .util {
+      justify-self: end;
+      display: flex;
+      gap: 18px;
+      font-size: 14px;
+      color: var(--mute)
+    }
+
+    nav {
+      background: var(--bg);
+      border-block: 1px solid var(--line);
+      position: sticky;
+      top: env(safe-area-inset-top, 0px);
+      z-index: 50
+    }
+
+    .cat {
+      display: flex;
+      gap: 34px;
+      justify-content: center;
+      height: 52px;
+      align-items: center;
+      overflow-x: auto;
+      scrollbar-width: none
+    }
+
+    .cat a {
+      flex: none;
+      font-family: var(--mj);
+      font-weight: 400;
+      font-size: 16px;
+      color: var(--deep);
+      padding: 4px 0;
+      border-bottom: 2px solid transparent
+    }
+
+    .cat a:hover {
+      border-color: var(--mocha)
+    }
+
+    /* hero */
+    .sl {
+      position: relative;
+      overflow: hidden
+    }
+
+    .track {
+      display: flex;
+      transition: transform .7s cubic-bezier(.65, 0, .35, 1)
+    }
+
+    .sd {
+      flex: 0 0 100%
+    }
+
+    .sd:nth-child(1) {
+      background: var(--s1)
+    }
+
+    .sd:nth-child(2) {
+      background: var(--s1)
+    }
+
+    .sd:nth-child(3) {
+      background: var(--s1)
+    }
+
+    .sg {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 56px;
+      align-items: center;
+      padding: 64px 0 72px;
+      min-height: 520px
+    }
+
+    .sg h1 {
+      font-family: var(--pf);
+      font-weight: 400;
+      font-size: clamp(46px, 7vw, 88px);
+      line-height: 1.3;
+      color: var(--deep);
+      letter-spacing: -.01em
+    }
+
+    .sg h2 {
+      font-family: var(--mj);
+      font-weight: 400;
+      font-size: clamp(20px, 2.6vw, 28px);
+      margin: 22px 0 8px
+    }
+
+    .sg p {
+      color: var(--mute);
+      margin-top: 10px;
+      margin-bottom: 15px;
+      max-width: 26em
+    }
+
+    .bt {
+      display: inline-block;
+      background: var(--deep);
+      color: var(--bg);
+      padding: 5px 30px;
+      font-family: var(--mj);
+      font-weight: 400;
+      margin-top: 13px;
+    }
+
+    .bt:hover {
+      background: var(--ink)
+    }
+
+    .hp {
+      aspect-ratio: 5/4;
+      /*box-shadow: 16px 16px 0 var(--latte)*/
+      border: 3px solid #fff;
+    }
+
+    .a1,
+    .a2,
+    .a3 {
+      background-repeat: no-repeat;
+      image-rendering: auto;
+      backface-visibility: hidden;
+      transform: translateZ(0);
+    }
+
+    .mi {
+      align-self: start;
+      aspect-ratio: 3 / 2;
+      /* 1415/1136보다 세로를 더 줄임. 더 넓게 하려면 16 / 10 */
+      height: auto;
+      min-height: 0;
+      width: 100%;
+    }
+
+    .a1 {
+      background: url(/image/packpouch_strawberry_02.jpg);
+      background-size: 135% auto;
+      background-position: 63% 65%;
+    }
+
+    .a2 {
+      background: url(/image/pouch_all.jpg);
+      background-size: 100% auto;
+      background-position: 50% 40%;
+    }
+
+    .a3 {
+      background: url(/image/packpouch_all.jpg);
+      background-size: 100% auto;
+      background-position: 50% 53%;
+    }
+
+    .modal-img,
+    .pimg {
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      image-rendering: auto;
+      transform: translateZ(0);
+    }
+
+    .modal-image-box {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      /* 1:1 정사각형에서 가로가 더 긴 직사각형으로 변경 */
+      max-height: 360px;
+      /* 너무 커지는 것을 막고 싶을 때 조절 */
+      overflow: hidden;
+    }
+
+    .modal-image-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      /* 박스 비율에 맞춰 꽉 채우기 (잘림이 싫으면 contain) */
+    }
+
+    .arr {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border: 1.5px solid var(--deep);
+      background: transparent;
+      color: var(--deep);
+      font-size: 24px;
+      line-height: 1;
+      cursor: pointer;
+      border-radius: 50%;
+      z-index: 3
+    }
+
+    .arr:hover {
+      background: var(--deep);
+      color: var(--bg)
+    }
+
+    .arr.l {
+      left: 16px
+    }
+
+    .arr.r {
+      right: 16px
+    }
+
+    .dots2 {
+      position: absolute;
+      bottom: 20px;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      z-index: 3
+    }
+
+    .dots2 button {
+      width: 28px;
+      height: 3px;
+      border: 0;
+      background: var(--mocha);
+      opacity: .35;
+      padding: 0;
+      cursor: pointer
+    }
+
+    .dots2 button[aria-current=true] {
+      opacity: 1
+    }
+
+    /* feature */
+    .feat {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding: 56px 0 24px
+    }
+
+    .ft {
+      position: relative;
+      aspect-ratio: 4/3;
+      display: flex;
+      align-items: flex-end;
+      padding: 22px;
+      color: #fff;
+      overflow: hidden
+    }
+
+    .ft::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, rgba(47, 36, 31, .7), transparent 60%)
+    }
+
+    .ft>* {
+      position: relative
+    }
+
+    .ft h3 {
+      font-family: var(--mj);
+      font-weight: 400;
+      font-size: 22px
+    }
+
+    .ft p {
+      font-size: 13px;
+      opacity: .9
+    }
+
+    /* titles & cards */
+    section {
+      padding: 72px 0;
+      background-color: #fff;
+    }
+
+    .t {
+      text-align: center;
+      margin-bottom: 36px
+    }
+
+    .t h2 {
+      font-family: var(--pf);
+      font-weight: 400;
+      font-size: clamp(36px, 5vw, 48px);
+      color: var(--deep);
+      line-height: 1.1
+    }
+
+    .t p {
+      font-family: var(--sans);
+      color: var(--mute);
+      margin-top: 6px
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px 20px
+    }
+
+    .pc {
+      background: none;
+      border: 0;
+      padding: 0;
+      text-align: center;
+      cursor: pointer;
+      display: block;
+      width: 100%
+    }
+
+    .pc .im {
+      display: block;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      transition: opacity .25s
+    }
+
+    .pc:hover .im {
+      opacity: .88
+    }
+
+    .pc b {
+      display: block;
+      margin-top: 12px;
+      font-family: var(--mj);
+      font-weight: 400;
+      font-size: 16px
+    }
+
+    .pc small {
+      color: var(--mute);
+      font-size: 13px
+    }
+
+    .alt {
+      background: var(--sand)
+    }
+
+    /* bands */
+    .band {
+      position: relative;
+      min-height: 320px;
+      display: flex;
+      align-items: center;
+      color: #fff
+    }
+
+    .band::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(47, 36, 31, .82), rgba(47, 36, 31, .1) 75%)
+    }
+
+    .band .wrap {
+      position: relative
+    }
+
+    .band h2 {
+      font-family: var(--pf);
+      font-weight: 400;
+      font-size: clamp(34px, 5vw, 55px);
+      line-height: 1.1
+    }
+
+    .band p {
+      font-family: var(--sans);
+      margin-top: 10px;
+      font-size: 17px;
+      opacity: .92
+    }
+
+    .ba {
+      background-image: var(--i5);
+      background-position: 50% 57%
+    }
+
+    .bb {
+      background-image: var(--i7);
+      background-position: 50% 62%
+    }
+
+    /* new in */
+    .nw {
+      display: grid;
+      grid-template-columns: .8fr 2.2fr;
+      gap: 24px
+    }
+
+    .side {
+      background-image: url(image/packpouch_strawberry_02.jpg);
+      position: relative;
+      min-height: 320px;
+      height: 761px;
+      display: flex;
+      align-items: flex-end;
+      padding: 28px;
+      color: #fff
+    }
+
+    .side::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(45deg, rgba(47, 36, 31, .75), transparent 65%);
+      border-radius: 18px;
+    }
+
+    .side>* {
+      position: relative
+    }
+
+    .side h3 {
+      font-family: var(--pf);
+      font-weight: 400;
+      font-size: 34px;
+      line-height: 1.1
+    }
+
+    .side p {
+      font-size: 14px;
+      margin-top: 6px
+    }
+
+    .nw .grid {
+      grid-template-columns: repeat(3, 1fr)
+    }
+
+    /* tabs */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      gap: 28px;
+      margin-bottom: 34px;
+      flex-wrap: wrap
+    }
+
+    .tabs button {
+      background: none;
+      border: 0;
+      border-bottom: 2px solid transparent;
+      font-family: var(--mj);
+      font-weight: 400;
+      font-size: 16px;
+      color: var(--mute);
+      padding: 4px 0;
+      cursor: pointer
+    }
+
+    .tabs button[aria-pressed=true] {
+      color: var(--deep);
+      border-color: var(--deep)
+    }
+
+    /* story */
+    .story {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px
+    }
+
+    .story h3 {
+      font-family: var(--mj);
+      font-weight: 400;
+      font-size: 20px;
+      color: var(--deep);
+      padding-top: 14px;
+      border-top: 2px solid var(--deep);
+      margin-bottom: 8px
+    }
+
+    .story p {
+      color: var(--mute);
+      font-size: 15px
+    }
+
+    .insta {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 8px
+    }
+
+    .insta .im {
+      aspect-ratio: 1
+    }
+
+    .empty {
+      border: 1px solid var(--line);
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--mute);
+      background: var(--card)
+    }
+
+    .empty b {
+      display: block;
+      font-family: var(--mj);
+      color: var(--ink);
+      font-size: 18px
+    }
+
+    footer {
+      background: var(--deep);
+      color: var(--bg);
+      padding: 40px 0;
+      font-size: 13px
+    }
+
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap
+    }
+
+    footer .logo {
+      align-items: flex-start;
+      margin-bottom: 12px
+    }
+
+    footer .logo em,
+    footer .logo span {
+      color: var(--bg)
+    }
+
+    footer ul {
+      list-style: none;
+      display: flex;
+      gap: 18px;
+      padding: 0;
+      margin: 0 0 10px;
+      flex-wrap: wrap
+    }
+
+    footer p {
+      opacity: .75
+    }
+
+    /* modal */
+    dialog {
+      border: 0;
+      padding: 0;
+      width: min(900px, 100% - 28px);
+      max-height: calc(100dvh - 28px);
+      overflow: auto;
+      background: var(--bg);
+      color: var(--ink);
+      box-shadow: 0 30px 70px -20px rgba(0, 0, 0, .6)
+    }
+
+    dialog[open] {
+      animation: pop .3s ease-out
+    }
+
+    dialog::backdrop {
+      background: rgba(47, 36, 31, .65)
+    }
+
+    @keyframes pop {
+      from {
+        opacity: 0;
+        transform: translateY(14px)
+      }
+
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+    .x {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 40px;
+      height: 40px;
+      border: 0;
+      border-radius: 50%;
+      background: var(--bg);
+      color: var(--deep);
+      font-size: 18px;
+      cursor: pointer;
+      z-index: 2
+    }
+
+    .db {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr
+    }
+
+    .mi {
+      align-self: start;
+      aspect-ratio: 3 / 2;
+      height: auto;
+      min-height: 0;
+      width: 100%;
+    }
+
+    .dc {
+      padding: 34px 30px
+    }
+
+    .dc .cp {
+      font-size: 13px;
+      color: var(--mocha)
+    }
+
+    .dc h3 {
+      font-family: var(--mj);
+      font-weight: 400;
+      font-size: 28px;
+      margin: 4px 0 10px;
+      color: var(--deep)
+    }
+
+    .dc .ds {
+      color: var(--mute);
+      font-size: 15px
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0 14px
+    }
+
+    th,
+    td {
+      padding: 9px 6px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      font-size: 15px
+    }
+
+    th {
+      font-family: var(--mj);
+      color: var(--mocha);
+      font-weight: 400;
+      font-size: 13px
+    }
+
+    td:first-child {
+      color: var(--mute)
+    }
+
+    td b {
+      font-family: var(--pf);
+      font-weight: 400;
+      font-size: 21px
+    }
+
+    .dgm {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 14px;
+      color: var(--mute);
+      font-size: 13px
+    }
+
+    .dg {
+      border: 1.5px dashed var(--mocha);
+      background: var(--sand);
+      height: 96px;
+      flex: none
+    }
+
+    .tg {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px
+    }
+
+    .tg span {
+      border: 1px solid var(--latte);
+      padding: 2px 12px;
+      font-size: 13px;
+      color: var(--deep)
+    }
+
+    @media (max-width:860px) {
+      .head {
+        grid-template-columns: 1fr auto;
+        height: auto;
+        padding: 14px 0
+      }
+
+      .search {
+        display: none
+      }
+
+      .logo em {
+        font-size: 30px
+      }
+
+      .cat {
+        justify-content: flex-start;
+        gap: 26px
+      }
+
+      .sg {
+        grid-template-columns: 1fr;
+        gap: 34px;
+        padding: 40px 0 70px;
+        min-height: 0
+      }
+
+      .hp {
+        border: 3px solid #fff;
+        margin-right: 10px
+      }
+
+      .arr {
+        display: none
+      }
+
+      .feat,
+      .story {
+        grid-template-columns: 1fr
+      }
+
+      .feat {
+        gap: 14px
+      }
+
+      .grid,
+      .nw .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px 14px
+      }
+
+      .nw {
+        grid-template-columns: 1fr
+      }
+
+      .side {
+        min-height: 220px
+      }
+
+      .insta {
+        grid-template-columns: repeat(3, 1fr)
+      }
+
+      section {
+        padding: 52px 0;
+        background-color: #fff;
+      }
+
+      .db {
+        grid-template-columns: 1fr
+      }
+
+      .mi {
+        min-height: 0
+      }
+
+      .dc {
+        padding: 24px 20px
+      }
+
+      .band {
+        min-height: 260px
+      }
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      * {
+        animation: none !important;
+        scroll-behavior: auto !important;
+        transition: none !important
+      }
+    }
+
+    .sg h1 {
+      font-size: clamp(42px, 6.4vw, 40px);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    .sd .sg h1,
+    .sd .sg h2 {
+      color: var(--h, var(--deep))
+    }
+
+    .sd .sg p {
+      color: var(--tx, var(--mute))
+    }
+
+    .sd:nth-child(3) {
+      --h: var(--deep);
+      --tx: var(--mute)
+    }
+
+    .arr {
+      background: rgba(255, 250, 244, .94);
+      color: #4a2e22;
+      border-color: transparent;
+      box-shadow: 0 4px 12px -4px rgba(0, 0, 0, .35)
+    }
+
+    .t h2::after {
+      content: "";
+      display: block;
+      width: 36px;
+      height: 3px;
+      background: var(--mocha);
+      margin: 1px auto 8px;
+    }
+
+    .story h3 {
+      border-top-color: var(--mocha)
+    }
+
+    .tabs button[aria-pressed=true] {
+      border-color: var(--mocha)
+    }
+
+    dialog {
+      border-radius: 26px
+    }
+
+    .x {
+      background: var(--sand)
+    }
+
+    .db {
+      grid-template-columns: 1.1fr .9fr;
+      gap: 28px;
+      padding: 28px;
+      align-items: center
+    }
+
+    .mi {
+      position: relative;
+      aspect-ratio: 1415/1136;
+      min-height: 0;
+      width: 100%;
+      border-radius: 18px;
+      border: 4px solid var(--latte)
+    }
+
+    .ln {
+      position: absolute;
+      background: #fff;
+      box-shadow: 0 0 4px rgba(0, 0, 0, .45)
+    }
+
+    .lw {
+      left: 10%;
+      right: 10%;
+      bottom: 7%;
+      height: 2px
+    }
+
+    .lh {
+      top: 10%;
+      bottom: 10%;
+      left: 6%;
+      width: 2px
+    }
+
+    .dw,
+    .dh {
+      position: absolute;
+      background: #fff;
+      color: var(--mocha);
+      font-family: var(--mj);
+      font-size: 15px;
+      padding: 3px 14px;
+      border-radius: 999px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, .25);
+      white-space: nowrap
+    }
+
+    .dw {
+      left: 50%;
+      bottom: 7%;
+      transform: translate(-50%, 50%)
+    }
+
+    .dh {
+      left: 6%;
+      top: 50%;
+      transform: translate(-50%, -50%) rotate(-90deg)
+    }
+
+    .dc {
+      padding: 0
+    }
+
+    .dc .cp {
+      display: inline-block;
+      background: var(--sand);
+      color: var(--mocha);
+      border-radius: 999px;
+      padding: 2px 14px;
+      font-size: 14px
+    }
+
+    .tg span {
+      border: 0;
+      border-radius: 999px;
+      background: var(--sand);
+      padding: 3px 14px
+    }
+
+    .sg h1.main_txt {
+      font-family: var(--sans);
+      font-weight: 350;
+      font-size: 32px;
+      letter-spacing: 0.02em;
+    }
+
+    .feat>div {
+      min-width: 0;
+    }
+
+    .feat a {
+      display: block;
+    }
+
+    .feat img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+
+    @media (max-width:860px) {
+      .feat {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .sg h1.main_txt {
+        font-size: 26px;
+      }
+
+      .db {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 20px
+      }
+
+      .grid,
+      .nw .grid {
+        align-items: start;
+      }
+
+      .pc {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+      }
+
+      .pc b {
+        font-size: 14px;
+        line-height: 1.4;
+        min-height: 2.8em;
+        /* 이름 2줄 높이를 항상 확보 */
+        word-break: keep-all;
+        /* 한글 단어 중간에서 안 끊기게 */
+      }
+
+      .pc .pr {
+        font-size: 14px;
+      }
+
+      .pc small {
+        font-size: 12px;
+      }
+    }
+
+
+    .logo em,
+    .cat a,
+    .bt,
+    .pc b,
+    .tabs button,
+    th {
+      font-weight: 700
+    }
+
+    .sg h1,
+    .t h2,
+    .band h2,
+    .side h3 {
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .sg h2,
+    .ft h3,
+    .story h3,
+    .dc h3 {
+      font-weight: 800
+    }
+
+    td b {
+      font-weight: 500
+    }
+
+    .t p,
+    .band p {
+      font-family: var(--mj)
+    }
+
+    .pc .im {
+      transform-origin: 50% 90%
+    }
+
+    .pc:hover .im {
+      opacity: 1;
+      /*animation: wob .7s ease-in-out*/
+    }
+
+    @keyframes wob {
+
+      0%,
+      100% {
+        transform: rotate(0)
+      }
+
+      20% {
+        transform: rotate(-4deg)
+      }
+
+      40% {
+        transform: rotate(3.5deg)
+      }
+
+      60% {
+        transform: rotate(-2.5deg)
+      }
+
+      80% {
+        transform: rotate(1.5deg)
+      }
+    }
+
+    .cat a,
+    .bt,
+    .pc b,
+    .tabs button,
+    .empty b,
+    .story h3 {
+      font-family: var(--sans);
+      font-weight: 500
+    }
+
+    .t p,
+    .band p,
+    .logo span,
+    .side p,
+    .dw,
+    .dh,
+    th,
+    .t p {
+      font-family: var(--sans)
+    }
+
+    .dw,
+    .dh,
+    th {
+      font-weight: 500
+    }
+
+    .pr {
+      display: block;
+      margin-top: 2px;
+      font-family: var(--sans);
+      font-weight: 500;
+      font-size: 15px;
+      color: var(--deep)
+    }
+
+    .pp {
+      margin: 2px 0 8px;
+      font-size: 14px;
+      color: var(--mute)
+    }
+
+    .pp b {
+      font-family: var(--sans);
+      font-weight: 500;
+      font-size: 24px;
+      color: var(--deep);
+      margin-right: 6px
+    }
+
+    .dc .ds {
+      font-size: 14px
+    }
+
+    /* ===== 팝업 썸네일 + 이미지 전환 ===== */
+    .mwrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 0
+    }
+
+    .thumbs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap
+    }
+
+    .thumbs:empty {
+      display: none
+    }
+
+    .thumbs button {
+      width: 64px;
+      height: 64px;
+      padding: 0;
+      border: 2px solid transparent;
+      border-radius: 10px;
+      background-color: var(--latte);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      cursor: pointer;
+      opacity: .6;
+      transition: opacity .2s
+    }
+
+    .thumbs button:hover {
+      opacity: .85
+    }
+
+    .thumbs button[aria-current=true] {
+      border-color: var(--mocha);
+      opacity: 1
+    }
+
+    /* 두 번째 이미지부터는 치수선 숨김 */
+    .mi.alt-img .ln,
+    .mi.alt-img .dw,
+    .mi.alt-img .dh {
+      display: none
+    }
+  </style>
+</head>
+
+<body>
+  <div class="bar">당신의 일상에 작은 행복을, 파비캣 ♡</div>
+  <div class="wrap head">
+    <label class="search"><input type="search" placeholder="상품명을 검색해 주세요" aria-label="상품 검색"><span
+        aria-hidden="true">⌕</span></label>
+    <a class="logo" href="#top"><em><img src="/image/logo.png"></em><span>파비캣</span></a>
+    <div class="util"><a href="#contact">고객센터</a><a href="#all">장바구니</a></div>
+  </div>
+  <nav>
+    <div class="wrap cat">
+      <a href="#all" data-f="전체상품">전체상품</a><a href="#all" data-f="신상품">신상품 NEW</a><a href="#all" data-f="파우치">파우치</a><a
+        href="#all" data-f="미니 소품">미니 소품</a><a href="#all" data-f="복주머니">복주머니</a><a href="#story">브랜드 스토리</a><a
+        href="#all" data-f="공지사항">공지사항</a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <div class="sl" aria-roledescription="carousel" aria-label="파비캣 소개 배너">
+      <div class="track">
+        <div class="sd" role="group" aria-roledescription="slide">
+          <div class="wrap sg">
+            <div>
+              <h1 class="main_txt">작은 소품에 사랑을 담다 <span style="font-size: 22px;">♡</span></h1>
+              <p>정성스러운 손길로 만드는 세상에 단 하나뿐인 핸드메이드</p><a class="bt" href="#all">소품 보러가기</a>
+            </div>
+            <div class="hp a1" role="img" aria-label="핸드메이드 라벨 클로즈업"></div>
+          </div>
+        </div>
+        <div class="sd" role="group" aria-roledescription="slide">
+          <div class="wrap sg">
+            <div>
+              <h1 class="main_txt">작은 디테일 하나까지<br />정성을 담았습니다.</h1>
+              <p>라벨을 다는 작은 바느질까지 정성껏 마무리해요.</p><a class="bt" href="#all">소품 보러가기</a>
+            </div>
+            <div class="hp a2" role="img" aria-label="라벨 박음질 클로즈업"></div>
+          </div>
+        </div>
+        <div class="sd" role="group" aria-roledescription="slide">
+          <div class="wrap sg">
+            <div>
+              <h1 class="main_txt">마음에 드는 무늬를 골라요</h1>
+              <p>딸기, 튤립, 잔꽃, 리본까지. 취향에 맞는 소품을 만나보세요.</p><a class="bt" href="#all">소품 보러가기</a>
+            </div>
+            <div class="hp a3" role="img" aria-label="보태니컬 복주머니 클로즈업"></div>
+          </div>
+        </div>
+      </div>
+      <button class="arr l" aria-label="이전 배너">‹</button><button class="arr r" aria-label="다음 배너">›</button>
+      <div class="dots2"><button aria-label="1번 배너" aria-current="true"></button><button
+          aria-label="2번 배너"></button><button aria-label="3번 배너"></button></div>
+    </div>
+
+    <div class="wrap feat">
+      <div>
+        <a href="#all" data-f="파우치"><img src="image/thumb_01.jpg" alt="파우치"></a>
+        <div class="ft-txt">
+          <b>파우치</b><br />
+          <span>지퍼로 닫는 파우치</span>
+        </div>
+      </div>
+      <div>
+        <a href="#all" data-f="미니 소품"><img src="image/thumb_02.jpg" alt="미니 파우치"></a>
+        <div class="ft-txt">
+          <b>미니 파우치</b><br />
+          <span>가볍게 챙기는 데일리 아이템</span>
+        </div>
+      </div>
+      <div>
+        <a href="#all" data-f="복주머니"><img src="image/thumb_03.jpg" alt="도시락 주머니"></a>
+        <div class="ft-txt">
+          <b>복주머니</b><br />
+          <span>끈으로 조이는 복주머니</span>
+        </div>
+      </div>
+    </div>
+    <section>
+      <div class="wrap">
+        <div class="t">
+          <h2>Our Picks</h2>
+          <p>파비캣이 추천하는 소품</p>
+        </div>
+        <div class="grid" id="picks"></div>
+      </div>
+    </section>
+
+    <div class="band ba">
+      <div class="wrap">
+        <h2>Every stitch,<br>made by hand</h2>
+        <p>라벨 하나, 박음질 하나까지 손으로 만들어요.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="wrap">
+        <div class="t">
+          <h2>New In</h2>
+          <p>새로 들어온 소품</p>
+        </div>
+        <div class="nw">
+          <a class="side" href="#all" data-f="전체상품">
+            <div>
+              <h3>Floral<br>Collection</h3>
+              <p>꽃무늬 소품 모아보기</p>
+            </div>
+          </a>
+          <div class="grid" id="newin"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="band bb">
+      <div class="wrap">
+        <h2>Small, but<br>close to you</h2>
+        <p>손안에 쏙 들어오는 작은 소품이에요.</p>
+      </div>
+    </div>
+
+    <section id="all" class="alt" style="background-color: #fff;">
+      <div class="wrap">
+        <div class="t">
+          <h2>All Items</h2>
+          <p>전체상품 소품</p>
+        </div>
+        <div class="tabs" id="tabs"></div>
+        <div class="grid" id="list"></div>
+      </div>
+    </section>
+
+    <section id="story">
+      <div class="wrap">
+        <div class="t">
+          <h2>Our Story</h2>
+          <p>파비캣 이야기</p>
+        </div>
+        <div class="story">
+          <div>
+            <h3>MADE WITH CARE</h3>
+            <p>작은 소품 하나에도 정성을 담아 직접 만들어요.</p>
+          </div>
+          <div>
+            <h3>VARIOUS PATTERNS</h3>
+            <p>딸기, 튤립, 잔꽃, 리본까지 취향대로 골라보세요.</p>
+          </div>
+          <div>
+            <h3>SIZE GUIDE</h3>
+            <p>립밤 케이스부터 복주머니까지, 다양한 크기로<br />준비했어요. ♡</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <div class="t">
+          <h2>Reviews</h2>
+          <p>소품과 함께한 이야기</p>
+        </div>
+        <div class="empty"><b>첫 번째 리뷰를 기다리고 있어요</b>파비캣 소품을 만난 소감을 들려주세요.</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="t">
+          <h1 style="margin: 0;"><img src="/image/logo.png" alt="로고"></h1>
+          <p>♡</p>
+          <p>인스타그램에서 만나요</p>
+        </div>
+        <div class="insta"><span class="im i1"></span><span class="im i3"></span><span class="im i5"></span><span
+            class="im i8"></span><span class="im i10"></span><span class="im i6"></span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <div>
+        <div class="logo"><em><img src="/image/logo.png"></em><span>파비캣</span></div>
+        <ul>
+          <li>브랜드 소개</li>
+          <li>이용약관</li>
+          <li>개인정보처리방침</li>
+          <li>배송 안내</li>
+          <li>고객센터</li>
+        </ul>
+        <p>© 2026 파비캣. All rights reserved.</p>
+      </div>
+      <div>
+        <p>문의 favi@naver.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="dlg" aria-labelledby="dt"><button class="x" aria-label="닫기">✕</button>
+    <div class="db">
+      <div class="mwrap">
+        <div class="im mi" id="mi" role="img"><i class="ln lw"></i><i class="ln lh"></i><span class="dw"
+            id="dw"></span><span class="dh" id="dh"></span></div>
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+      <div class="dc"><span class="cp" id="cp"></span>
+        <h3 id="dt"></h3>
+        <div class="pp" id="pp"></div>
+        <p class="ds" id="ds"></p>
+        <table>
+          <thead>
+            <tr>
+              <th>사이즈</th>
+              <th>cm</th>
+              <th>inch</th>
+            </tr>
+          </thead>
+          <tbody id="tb"></tbody>
+        </table>
+        <div class="tg" id="tg"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      /* ims: 팝업에 추가로 보여줄 이미지 경로 (여러 장 가능).
+         아래 경로는 임시로 이미 있는 파일을 넣어둔 것이니, 실제 상품 사진으로 바꿔주세요. */
+      var P = [
+        { n: '레드 튤립 파우치', f: '데일리 레드튤립 지퍼 파우치 화장품 생리대 패브릭파우치', c: '파우치', pr: '19,000', s: [['가로', '14.5', '5.7'], ['세로', '13.0', '5.1']], t: ['지퍼 여닫이', '붉은 지퍼', '핸드메이드 라벨'], ims: ['/image/pouch_all6.jpg', '/image/pouch_red2.jpg'] },
+        { n: '블루 튤립 파우치', f: '데일리 블루튤립 지퍼 파우치 화장품 생리대 패브릭파우치', c: '파우치', pr: '19,000', s: [['가로', '14.5', '5.7'], ['세로', '13.0', '5.1']], t: ['지퍼 여닫이', '노란 지퍼', '핸드메이드 라벨'], ims: ['/image/pouch_all6.jpg', '/image/pouch_blue2.jpg'] },
+        { n: '옐로우 튤립 파우치', f: '데일리 옐로우튤립 지퍼 파우치 화장품 생리대 패브릭파우치', c: '파우치', pr: '19,000', s: [['가로', '14.5', '5.7'], ['세로', '13.0', '5.1']], t: ['지퍼 여닫이', '노란 지퍼', '하트 지퍼 참', '핸드메이드 라벨'], ims: ['/image/pouch_all6.jpg', '/image/packpouch_yellowflower2.jpg'] },
+        { n: '딸기 패턴 파우치', f: '데일리 딸기 패턴 지퍼 파우치 가벼운 슬림 화장품 생리대 패브릭파우치', c: '파우치', pr: '20,000', s: [['가로', '14.5', '5.7'], ['세로', '13.0', '5.1']], t: ['지퍼 여닫이', '하트 지퍼 참', '핸드메이드 라벨'], ims: ['/image/pouch_all6.jpg', '/image/packpouch_strawberry_03.jpg'] },
+        { n: '체리블라썸 파우치', f: '쁘띠 체리블라썸 벚꽃 지퍼 파우치 화장품 생리대 패브릭파우치', c: '파우치', pr: '19,000', s: [['가로', '14.5', '5.7'], ['세로', '13.0', '5.1']], t: ['지퍼 여닫이', '분홍 지퍼', '핸드메이드 라벨'], ims: ['/image/pouch_all6.jpg', '/image/packpouch_smallflower2.jpg'] },
+        { n: '보태니컬 플라워 파우치', f: '보태니컬 플라워 지퍼 파우치 화장품 생리대 패브릭파우치', c: '파우치', pr: '20,000', s: [['가로', '14.5', '5.7'], ['세로', '13.0', '5.1']], t: ['지퍼 여닫이', '빨간 지퍼', '하트 지퍼 참', '핸드메이드 라벨'], ims: ['/image/pouch_all6.jpg', '/image/pouch_bigflower_red2.jpg'] },
+        { n: '스트로베리 립밤 키링', f: '쁘띠 스트로베리 딸기참 립밤키링 백참 가방장식 립밤케이스', c: '미니 소품', pr: '11,000', s: [['가로', '3 – 3.5', '1.2 – 1.4'], ['세로', '8.5', '3.3'], ['두께', '0.5', '0.2']], t: ['딸기 참 키링', '딸기 무늬 원단'], ims: ['/image/packpouch_strawberry_02.jpg', '/image/rippouch2.jpg'] },
+        { n: '곰돌이 리본 코듀로이 파우치', f: '쁘띠 곰돌이 리본 코듀로이 카드 명함 지갑 파우치', c: '미니 소품', pr: '25,000', s: [['가로', '10.5', '4.1'], ['세로', '9', '3.5'], ['두께', '0.5', '0.2']], t: ['스냅 단추', '핑크 고리', '핸드메이드 라벨'], ims: ['/image/pouch_teddybear2.jpg'] },
+        { n: '크림 이어폰 파우치', f: '크림 텍스처 이어폰 파우치 무선 유선 줄정리 똑딱이 케이스', c: '미니 소품', pr: '17,000', s: [['가로', '7.0', '2.8'], ['높이', '5.0', '2.0'], ['두께', '2.0', '0.8']], t: ['플랩 덮개', '고리 손잡이'], ims: ['/image/pouch_earphone2.jpg'] },
+        { n: '보태니컬 블랙 도시락 복주머니', f: '보태니컬 블랙 플라워 도시락 파우치 화장품 복주머니 핸드메이드 패브릭', c: '복주머니', pr: '27,000', s: [['가로', '27.0', '10.6'], ['세로', '17.5', '6.9'], ['바닥 넓이', '12.0', '4.7']], t: ['끈 조임', '검정 끈', '초록 안감'], ims: ['/image/packpouch_black2.jpg'] },
+        { n: '보태니컬 레드 도시락 복주머니', f: '보태니컬 레드 플라워 도시락 파우치 화장품 복주머니 핸드메이드 패브릭', c: '복주머니', pr: '27,000', s: [['가로', '27.0', '10.6'], ['세로', '17.5', '6.9'], ['바닥 넓이', '12.0', '4.7']], t: ['끈 조임', '빨간 끈', '분홍 안감'], ims: ['/image/packpouch_red2.jpg'] },
+        { n: '핑크 도트 도시락 복주머니', f: '핑크 도트 도시락 파우치 화장품 복주머니 핸드메이드 패브릭', c: '복주머니', pr: '25,000', s: [['가로', '27.0', '10.6'], ['세로', '17.5', '6.9'], ['바닥 넓이', '12.0', '4.7']], t: ['끈 조임', '흰 끈', '플라워 안감'], ims: ['/image/packpouch_pink2.jpg'] },
+        { n: '딸기 패턴 도시락 복주머니', f: '딸기 패턴 도시락 파우치 화장품 복주머니 핸드메이드 패브릭', c: '복주머니', pr: '27,000', s: [['가로', '27.0', '10.6'], ['세로', '17.5', '6.9'], ['바닥 넓이', '12.0', '4.7']], t: ['끈 조임', '붉은 끈', '빨간 안감'], ims: ['/image/packpouch_strawberry3.jpg'] },
+        { n: '옐로우 튤립 도시락 복주머니', f: '옐로우튤립 도시락 파우치 화장품 복주머니 핸드메이드 패브릭', c: '복주머니', pr: '25,000', s: [['가로', '27.0', '10.6'], ['세로', '17.5', '6.9'], ['바닥 넓이', '12.0', '4.7']], t: ['끈 조임', '흰 끈', '노란 안감'], ims: ['/image/packpouch_yellow2.jpg'] },
+        { n: '보태니컬 그린 도시락 복주머니', f: '보태니컬 그린 플라워 도시락 파우치 화장품 복주머니 핸드메이드 패브릭', c: '복주머니', pr: '25,000', s: [['가로', '27.0', '10.6'], ['세로', '17.5', '6.9'], ['바닥 넓이', '12.0', '4.7']], t: ['끈 조임', '흰 끈', '초록 안감'], ims: ['/image/packpouch_green2.jpg'] }
+      ];
+      /*
+      var P = [
+        {n: '레드튤립 파우치', f: '데일리 레드튤립 지퍼 파우치 화장품 생리대 패브릭파우치', c: '파우치', pr: '19,000', s: [['가로', '14.5', '5.7'], ['세로', '13.0', '5.1']], t: ['지퍼 여닫이', '붉은 지퍼', '핸드메이드 라벨'], ims: ['/image/pouch_all.jpg']},
+        {n: '블루튤립 파우치', f: '데일리 블루튤립 지퍼 파우치 화장품 생리대 패브릭파우치', c: '파우치', pr: '19,000', s: [['가로', '14.5', '5.7'], ['세로', '13.0', '5.1']], t: ['지퍼 여닫이', '노란 지퍼', '핸드메이드 라벨'], ims: ['/image/pouch_all.jpg']},
+        {n: '옐로우튤립 파우치', f: '데일리 옐로우튤립 지퍼 파우치 화장품 생리대 패브릭파우치', c: '파우치', pr: '19,000', s: [['가로', '14.5', '5.7'], ['세로', '13.0', '5.1']], t: ['지퍼 여닫이', '노란 지퍼', '하트 지퍼 참', '핸드메이드 라벨'], ims: ['/image/pouch_all.jpg']},
+        {n: '딸기 패턴 파우치', f: '데일리 딸기 패턴 지퍼 파우치 가벼운 슬림 화장품 생리대 패브릭파우치', c: '파우치', pr: '20,000', s: [['가로', '14.5', '5.7'], ['세로', '13.0', '5.1']], t: ['지퍼 여닫이', '하트 지퍼 참', '핸드메이드 라벨'], ims: ['/image/pouch_all.jpg']},
+        {n: '체리블라썸 파우치', f: '쁘띠 체리블라썸 벚꽃 지퍼 파우치 화장품 생리대 패브릭파우치', c: '파우치', pr: '19,000', s: [['가로', '14.5', '5.7'], ['세로', '13.0', '5.1']], t: ['지퍼 여닫이', '분홍 지퍼', '핸드메이드 라벨'], ims: ['/image/pouch_all.jpg']},
+        {n: '보태니컬 플라워 파우치', f: '보태니컬 플라워 지퍼 파우치 화장품 생리대 패브릭파우치', c: '파우치', pr: '20,000', s: [['가로', '14.5', '5.7'], ['세로', '13.0', '5.1']], t: ['지퍼 여닫이', '붉은 지퍼', '하트 지퍼 참', '핸드메이드 라벨'], ims: ['/image/pouch_all.jpg']},
+        {n: '스트로베리 립밤 키링', f: '쁘띠 스트로베리 딸기참 립밤키링 백참 가방장식 립밤케이스', c: '미니 소품', pr: '11,000', s: [['가로', '3 – 3.5', '1.2 – 1.4'], ['세로', '8.5', '3.3'], ['두께', '0.5', '0.2']], t: ['딸기 참 키링', '딸기 무늬 원단'], ims: ['/image/packpouch_strawberry_02.jpg']},
+        {n: '곰돌이 리본 코듀로이 파우치', f: '쁘띠 곰돌이 리본 코듀로이 카드 명함 지갑 파우치', c: '미니 소품', pr: '25,000', s: [['가로', '10.5', '4.1'], ['세로', '9', '3.5'], ['두께', '0.5', '0.2']], t: ['스냅 단추', '핑크 고리', '핸드메이드 라벨']},
+        {n: '크림 이어폰 파우치', f: '크림 텍스처 이어폰 파우치 무선 유선 줄정리 똑딱이 케이스', c: '미니 소품', pr: '17,000', s: [['가로', '7.0', '2.8'], ['높이', '5.0', '2.0'], ['두께', '2.0', '0.8']], t: ['플랩 덮개', '고리 손잡이']},
+        {n: '보태니컬 도시락 복주머니', f: '보태니컬 플라워 도시락 파우치 화장품 복주머니 핸드메이드 패브릭', c: '복주머니', pr: '25,000', s: [['가로', '27.0', '10.6'], ['세로', '17.5', '6.9'], ['바닥 넓이', '12.0', '4.7']], t: ['끈 조임', '붉은 끈', '초록 안감'], ims: ['/image/packpouch_all.jpg']},
+        {n: '보태니컬 도시락 복주머니', f: '보태니컬 플라워 도시락 파우치 화장품 복주머니 핸드메이드 패브릭', c: '복주머니', pr: '25,000', s: [['가로', '27.0', '10.6'], ['세로', '17.5', '6.9'], ['바닥 넓이', '12.0', '4.7']], t: ['끈 조임', '붉은 끈', '초록 안감'], ims: ['/image/packpouch_all.jpg']}
+      ];*/
+      var $ = function (s) { return document.querySelector(s) };
+      function card(k) { var p = P[k]; return '<button class="pc" data-k="' + k + '"><span class="im i' + (k + 1) + '" role="img" aria-label="' + p.n + '"></span><b>' + p.n + '</b><span class="pr">' + p.pr + '원</span><small>' + p.s.map(function (x) { return x[1] }).join(' × ') + 'cm</small></button>' }
+      function fill(id, ks) { $(id).innerHTML = ks.map(card).join('') }
+      fill('#picks', [3, 1, 7, 8]); fill('#newin', [0, 2, 4, 5, 6, 9]);
+      var cats = ['전체상품', '파우치', '미니 소품', '복주머니'], cur = '전체상품';
+      function list() {
+        $('#list').innerHTML = P.map(function (p, k) { return (cur == '전체상품' || p.c == cur) ? card(k) : '' }).join('');
+        $('#tabs').innerHTML = cats.map(function (c) { return '<button data-f="' + c + '" aria-pressed="' + (c == cur) + '">' + c + '</button>' }).join('')
+      }
+      list();
+      document.addEventListener('click', function (e) {
+        var f = e.target.closest('[data-f]'); if (f) { cur = f.getAttribute('data-f'); list(); if (f.tagName == 'BUTTON') return }
+        var c = e.target.closest('.pc'); if (c) open(+c.getAttribute('data-k'))
+      });
+      var dlg = $('#dlg');
+      function open(k) {
+        var p = P[k];
+        $('#mi').className = 'im mi i' + (k + 1);
+        $('#mi').setAttribute('aria-label', p.n);
+        $('#cp').textContent = p.c; $('#dt').textContent = p.n; $('#ds').textContent = p.f;
+        $('#pp').innerHTML = '<b>' + p.pr + '원</b> <span>배송비 3,200원</span>';
+        $('#tb').innerHTML = p.s.map(function (x) { return '<tr><td>' + x[0] + '</td><td><b>' + x[1] + '</b></td><td>약 ' + x[2] + '</td></tr>' }).join('');
+        $('#tg').innerHTML = p.t.map(function (x) { return '<span>' + x + '</span>' }).join('');
+        $('#dw').textContent = '↔ ' + p.s[0][1] + 'cm'; $('#dh').textContent = '↕ ' + p.s[1][1] + 'cm';
+
+        // 이미지 목록: 기존 대표 이미지 + 추가 이미지
+        var imgs = ['var(--i' + (k + 1) + ')'].concat((p.ims || []).map(function (u) { return 'url(' + u + ')' }));
+        var th = $('#thumbs'), mi = $('#mi');
+
+        function show(n) {
+          mi.style.backgroundImage = imgs[n];
+          mi.classList.toggle('alt-img', n > 0);
+          [].forEach.call(th.children, function (b, j) { b.setAttribute('aria-current', j == n) });
+        }
+
+        th.innerHTML = imgs.length > 1 ? imgs.map(function (src, j) {
+          return '<button type="button" style="background-image:' + src + '" data-n="' + j + '" aria-label="이미지 ' + (j + 1) + '"></button>';
+        }).join('') : '';
+        [].forEach.call(th.children, function (b) {
+          b.onclick = function () { show(+b.getAttribute('data-n')) };
+        });
+
+        show(0);
+        dlg.showModal();
+      }
+      $('.x').onclick = function () { dlg.close() };
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close() });
+      var tr = $('.track'), ds = [].slice.call(document.querySelectorAll('.dots2 button')), i = 0, t, x0 = 0;
+      function go(n) { i = (n + 3) % 3; tr.style.transform = 'translateX(-' + i * 100 + '%)'; ds.forEach(function (d, k) { d.setAttribute('aria-current', k == i) }) }
+      function auto() { clearInterval(t); if (!matchMedia('(prefers-reduced-motion:reduce)').matches) t = setInterval(function () { go(i + 1) }, 6000) }
+      $('.arr.l').onclick = function () { go(i - 1); auto() }; $('.arr.r').onclick = function () { go(i + 1); auto() };
+      ds.forEach(function (d, k) { d.onclick = function () { go(k); auto() } });
+      var sl = $('.sl'); sl.addEventListener('mouseenter', function () { clearInterval(t) }); sl.addEventListener('mouseleave', auto);
+      sl.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX }, { passive: true });
+      sl.addEventListener('touchend', function (e) { var d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 40) { go(i + (d < 0 ? 1 : -1)); auto() } });
+      auto();
+    })();
+  </script>
+</body>
+
+</html>
